@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Ink by Laura</title>
+    <style>
+      /* General page style */
+      body {
+          font-family: Arial, sans-serif;
+          background-color: #f9f9f9;
+          color: #333;
+          margin: 0;
+          padding: 0;
+      }
+
+      /* Header Section with background */
+      section[style*="background-image"] {
+          color: white;
+          text-align: center;
+      }
+
+      /* Buttons */
+      .btn, button {
+          background-color: #c0392b; /* deep red */
+          color: white;
+          padding: 10px 20px;
+          text-decoration: none;
+          border: none;
+          border-radius: 6px;
+          cursor: pointer;
+      }
+
+      .btn:hover, button:hover {
+          background-color: #e74c3c; /* lighter red on hover */
+      }
+
+      /* Headings */
+      h1, h2, h3 {
+          color: #1a1a1a;
+      }
+
+      /* Portfolio Images */
+      #portfolio {
+          background-color: #f2f2f2;
+      }
+
+      #portfolio img {
+          border-radius: 10px;
+          box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      }
+
+      /* Contact & Social Media Links */
+      #contact-us a {
+          color: #c0392b;
+          text-decoration: none;
+      }
+
+      #contact-us a:hover {
+          text-decoration: underline;
+      }
+
+      /* Tables in Products & Services */
+      table {
+          width: 100%;
+          border-collapse: collapse;
+          background-color: #fff;
+      }
+
+      th {
+          background-color: #1a1a1a;
+          color: #fff;
+      }
+
+      td, th {
+          border: 1px solid #ccc;
+          padding: 10px;
+          text-align: center;
+      }
+
+      /* Form Inputs */
+      input, select {
+          width: 100%;
+          padding: 8px;
+          margin-top: 5px;
+          margin-bottom: 15px;
+          border: 1px solid #ccc;
+          border-radius: 6px;
+      }
+
+      /* Footer */
+      footer {
+          background-color: #1a1a1a;
+          color: white;
+          padding: 20px 0;
+      }
+      footer a {
+          color: #c0392b;
+          text-decoration: none;
+      }
+      footer a:hover {
+          text-decoration: underline;
+      }
+    </style>
+</head>
+<body>
+    
+  <section style="
+    background-image: url(logo-image.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+">
+    
+    <p>
+        Ink by Laura transforms your ideas into timeless tattoos.<br>
+        Every line, every shade, designed with precision and artistry to tell your story on skin.
+    </p>
+    <nav class="btn-group">
+        <a href="#book-us" class="btn btn-primary">Book Us</a>
+        <a href="#contact-us" class="btn btn-secondary">Contact Us</a>
+        </nav>
+</section>
+
+
+<hr>
+<!---SECTI0N ID ABOUT US-->
+<section id="About-Us">
+    <h2>About Us</h2>
+    <P> <b>At Ink by Laura,</b> we transform your ideas into timeless tattoos, crafting every design with precision, care, 
+    and artistry to tell your story through every line and shade. We believe a tattoo is more than ink on skin—it is an expression of identity, a memory, or a personal journey.
+</P>
+
+<p> From your first concept to the finished piece, we guide you through a professional, safe, and creative process, ensuring that each tattoo becomes wearable art that lasts a lifetime. </p>
+
+
+    <div class="video-wrapper">
+        <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/QLMqfKPOL6w?si=1wnTl8Hfrj5p299C"
+         title="Laura"
+         frameborder="0"
+         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+         allowfullscreen>
+        </iframe> 
+</div>
+</section>
+<hr>
+
+<!---WHY CHOOSE US-->
+<section id="Whychooseus">
+<h2>Why Choose Us</h2>
+<p> <b>At Ink by Laura,</b> we focus on giving every client a safe, creative, and unforgettable tattoo experience.<br>
+    Here’s why our clients choose us:</p>
+<ul>
+    <li>Professional and Hygienic Studio </li>
+    <lI>Custom, Personalized Tattoo Designs</lI>
+    <li>Experienced Artists</li>
+    <li>Friendly Consultation and Aftercare Guidance</li>
+</ul>
+</section>
+<hr>
+
+<!-- Portfolio Section -->
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="gallery">
+    <figure>
+      <img src="tatoo1.jpeg" alt="Butterfly Tattoo">
+      <figcaption>Butterfly Tattoo</figcaption>
+    </figure>
+
+    <figure>
+      <img src="tatoo2.jpeg" alt="Stlying">
+      <figcaption>Stlying</figcaption>
+    </figure>
+
+    <figure>
+      <img src="tatoo3.jpeg" alt="Stlying">
+      <figcaption>Stlying</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- CSS inside HTML -->
+<style>
+  #portfolio {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+  }
+
+  #portfolio h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: #333;
+  }
+
+  .gallery {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  figure {
+    text-align: center;
+    margin: 0;
+  }
+
+  img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+  }
+
+  img:hover {
+    transform: scale(1.05);
+  }
+
+  figcaption {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #555;
+  }
+</style>
+<hr>
+
+<!-- PRODUCT & SERVICES -->
+<section id="Proudct & Services">
+  <h2>Proudct & Services</h2>
+  <table border="1" cellspacing="0" cellpadding="10">
+    <thead>
+      <tr>
+        <th>Service</th>
+        <th>Description</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Small Tattoo</td>
+        <td>Up to 2 inches</td>
+        <td>$50</td>
+      </tr>
+      <tr>
+        <td>Medium Tattoo</td>
+        <td>2–6 inches</td>
+        <td>$100</td>
+      </tr>
+      <tr>
+        <td>Large Tattoo</td>
+        <td>Full arm/back</td>
+        <td>$200+</td>
+      </tr>
+      <tr>
+        <td>Custom Design</td>
+        <td>Personalized artwork</td>
+        <td>Varies</td>
+      </tr>
+      <tr>
+        <td>Consultation</td>
+        <td>Pre and post tattoo guidance</td>
+        <td>Free</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+<hr>
+
+<!-- Newsletter Section -->
+<section id="newsletter">
+  <h2>Newsletter</h2>
+  <p>Subscribe for news, tips, and special offers from Ink by Laura.</p>
+
+  <form action="https://httpbin.org/post"
+   method="post">
+    <div class="form-row">
+      <div class="form-group">
+        <label for="fullname">Full Name:</label> <br>
+        <input type="text" id="fullname" name="fullname"
+         placeholder="Full Name" required minlength="3" maxlength="20">
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="state">State</label><br>
+        <select id="state" name="state" required>
+          <option value="">Select your state</option>
+          <option>Abia</option>
+          <option>Adamawa</option>
+          <option>Akwa Ibom</option>
+          <option>Anambra</option>
+          <option>Bauchi</option>
+          <option>Bayelsa</option>
+          <option>Benue</option>
+          <option>Borno</option>
+          <option>Cross River</option>
+          <option>Delta</option>
+          <option>Ebonyi</option>
+          <option>Edo</option>
+          <option>Ekiti</option>
+          <option>Enugu</option>
+          <option>Gombe</option>
+          <option>Imo</option>
+          <option>Jigawa</option>
+          <option>Kaduna</option>
+          <option>Kano</option>
+          <option>Katsina</option>
+          <option>Kebbi</option>
+          <option>Kogi</option>
+          <option>Kwara</option>
+          <option>Lagos</option>
+          <option>Nasarawa</option>
+          <option>Niger</option>
+          <option>Ogun</option>
+          <option>Ondo</option>
+          <option>Osun</option>
+          <option>Oyo</option>
+          <option>Plateau</option>
+          <option>Rivers</option>
+          <option>Sokoto</option>
+          <option>Taraba</option>
+          <option>Yobe</option>
+          <option>Zamfara</option>
+          <option>FCT</option>
+        </select>
+      </div>
+    </div>
+
+    
+<div class="checkbox-group">
+  <label>How did you hear about Ink by Laura?</label><br>
+
+  <div class="options-container">
+    <div class="option-item">
+      <input type="checkbox" id="friend" name="hear_about[]" value="friend">
+      <label for="friend">Friend</label>
+    </div>
+
+    <div class="option-item">
+      <input type="checkbox" id="social" name="hear_about[]" value="social">
+      <label for="social">Social Media</label>
+    </div>
+
+    <div class="option-item">
+      <input type="checkbox" id="others" name="hear_about[]" value="others">
+      <label for="others">Other</label>
+    </div>
+  </div>
+</div>
+
+<!-- Center the submit button -->
+<div align="center"> 
+  <button type="submit" class="submit-btn">Submit</button>
+</div>
+<hr>
+
+
+<!-- Contact Section -->
+<section id="contact-us">
+
+  <!-- Contact Information -->
+  <div class="footer-section">
+    <h3>Contact Info</h3>
+
+    <div class="contact-item">
+      <strong>Email:</strong><br>
+      inkbylaura@gmail.com
+    </div>
+
+    <div class="contact-item">
+      <strong>Phone:</strong><br>
+      +2347000000000
+    </div>
+
+    <div class="contact-item">
+      <strong>Address:</strong><br>
+      Ink by Laura Studio<br>
+      12 Ubah Crescent,<br>
+      Victory Estate, Iba, Lagos State
+    </div>
+
+    <!-- Social Media Horizontal -->
+    <div style="margin-top:15px;">
+      <strong>Follow Us:</strong><br>
+      <a href="https://wa.me/2347000000000" target="_blank">WhatsApp</a> |
+      <a href="https://facebook.com/inkbylaura" target="_blank">Facebook</a> |
+      <a href="https://instagram.com/inkbylaura" target="_blank">Instagram</a> |
+      <a href="https://twitter.com/inkbylaura" target="_blank">Twitter</a>
+    </div>
+
+   
+<hr>
+
+<!-- Book Us Section -->
+<section id="book-us">
+  <h2>Book a Session</h2>
+  <p>Fill out the form below to schedule your session with Ink by Laura.</p>
+
+  <form action="https://httpbin.org/post" method="post">
+
+    <div class="form-group">
+      <label for="book-name">Full Name:</label><br>
+      <input type="text" id="book-name" name="book-name" placeholder="Your Name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="book-email">Email:</label><br>
+      <input type="email" id="book-email" name="book-email" placeholder="Your Email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="book-date">Preferred Date:</label><br>
+      <input type="date" id="book-date" name="book-date" required>
+    </div>
+
+    <div class="form-group">
+      <label for="book-time">Preferred Time:</label><br>
+      <input type="time" id="book-time" name="book-time" required>
+    </div>
+
+    <!-- Centered Submit Button -->
+    <div align="center" style="margin-top:15px;">
+      <button type="submit">Book Now</button>
+    </div>
+
+  </form>
+</section>
+<hr>
+
+<!-- Footer Bottom -->
+<footer>
+  <div align="center" style="margin-top:10px;">
+    <p>Copyright &copy; 2026 Ink by Laura. All Rights Reserved. Created by Emmanuel Ferdinand</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+</body>
+</html>
